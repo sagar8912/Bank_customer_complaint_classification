@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #43cea2, #185a9d);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .result-card {
+            background: white;
+            width: 700px;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .complaint-box {
+            background: #f7f7f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            color: #444;
+        }
+
+        .prediction {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 22px;
+            color: #2f855a;
+            font-weight: bold;
+        }
+
+        .back-btn {
+            display: block;
+            margin: 30px auto 0;
+            width: fit-content;
+            text-decoration: none;
+            padding: 10px 25px;
+            background: #185a9d;
+            color: white;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #144b82;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="result-card">
+        <h2>Prediction Result</h2>
+
+        <div class="complaint-box">
+            {{ complaint }}
+        </div>
+
+        <div class="prediction">
+            Predicted Category: {{ prediction }}
+        </div>
+
+        <a href="/" class="back-btn">Classify Another Complaint</a>
+    </div>
+
+</body>
+</html>
+

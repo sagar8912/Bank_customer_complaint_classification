@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bank Complaint Classifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="card">
+        <img src="{{ url_for('static', filename='1734456889-341.webp') }}" class="logo">
+
+        <h1>Bank Complaint Classification</h1>
+        <p class="subtitle">
+            AI-powered system to automatically classify customer complaints
+        </p>
+
+        <form action="/predict" method="post">
+            <textarea name="complaint" placeholder="Enter customer complaint here..." required></textarea>
+            <button type="submit">Classify Complaint</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
+
+
